@@ -1,0 +1,6 @@
+@IPB2.LibraryBookLending_HostAddress = http://localhost:5160
+
+GET {{IPB2.LibraryBookLending_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

@@ -1,0 +1,6 @@
+@IPB2.LibraryBookLendingMinimalApi_HostAddress = http://localhost:5249
+
+GET {{IPB2.LibraryBookLendingMinimalApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

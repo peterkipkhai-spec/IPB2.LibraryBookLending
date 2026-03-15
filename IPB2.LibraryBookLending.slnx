@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="IPB2.LibraryBookLending/IPB2.LibraryBookLendingApi.csproj" />
+  <Project Path="IPB2.LibraryBookLendingApi.Database/IPB2.LibraryBookLendingApi.Database.csproj" />
+  <Project Path="IPB2.LibraryBookLendingMinimalApi/IPB2.LibraryBookLendingMinimalApi.csproj" />
+</Solution>
